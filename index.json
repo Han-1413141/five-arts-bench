@@ -1,17 +1,25 @@
 {
-  "title": "五术 AI 基准集",
+  "title": "五术 AI 基准集 · Five Arts Bench",
   "repositories": [
     {
       "id": "mingli-paired-bench",
-      "title": "全种类 AI 命理基准集",
+      "title": "命理赛事双盘对照 AI 基准集",
       "area": "命",
       "url": "https://github.com/Han-1413141/mingli-paired-bench"
     },
     {
       "id": "divination-arena-bench",
-      "title": "全种类 AI 占卜基准集",
+      "title": "占卜实案与同案对照 AI 基准集",
       "area": "卜",
       "url": "https://github.com/Han-1413141/divination-arena-bench"
+    },
+    {
+      "id": "life-event-timing-bench",
+      "title": "人生事件定年 AI 基准集",
+      "area": "命",
+      "url": "https://github.com/Han-1413141/life-event-timing-bench",
+      "previous_id": "life-event-age-bench",
+      "subset_of": "mingli-paired-bench"
     },
     {
       "id": "taichi-qigong-bench",
@@ -20,40 +28,46 @@
       "url": "https://github.com/Han-1413141/taichi-qigong-bench"
     },
     {
-      "id": "tcm-case-bench",
-      "title": "中医医案 AI 基准集",
+      "id": "medical-case-literature-bench",
+      "title": "医案与医学文献复现 AI 基准集",
       "area": "医",
-      "url": "https://github.com/Han-1413141/tcm-case-bench"
-    },
-    {
-      "id": "life-event-age-bench",
-      "title": "命理 AI 基准集 · 人生大事发生在哪一年？",
-      "area": "命",
-      "url": "https://github.com/Han-1413141/life-event-age-bench"
-    },
-    {
-      "id": "palm-face-bench",
-      "title": "手相与面相 AI 基准集",
-      "area": "相",
-      "url": "https://github.com/Han-1413141/palm-face-bench"
+      "url": "https://github.com/Han-1413141/medical-case-literature-bench",
+      "previous_id": "tcm-case-bench"
     },
     {
       "id": "fengshui-bench",
-      "title": "风水选址与建筑布局 AI 基准集",
+      "title": "风水选址与建筑朝向 AI 基准集",
       "area": "相",
       "url": "https://github.com/Han-1413141/fengshui-bench"
     },
     {
-      "id": "astro-calendar",
-      "title": "天象预报与历算 AI 基准集",
-      "area": "历算",
-      "url": "https://github.com/Han-1413141/astro-calendar"
+      "id": "palm-face-bench-lite",
+      "title": "历史手相与面相 AI 基准集 · 轻量版",
+      "area": "相",
+      "url": "https://github.com/Han-1413141/palm-face-bench-lite",
+      "previous_id": "palm-face-bench",
+      "subset_of": "historical-palm-face-bench"
     },
     {
-      "id": "text-witness-bench",
-      "title": "古籍残片拼合与文字复原 AI 基准集",
+      "id": "historical-palm-face-bench",
+      "title": "历史手相与面相 AI 基准集 · 研究版",
+      "area": "相",
+      "url": "https://github.com/Han-1413141/historical-palm-face-bench",
+      "previous_id": "xiang-historical-bench"
+    },
+    {
+      "id": "astronomy-forecast-bench",
+      "title": "天象观测预报与历算 AI 基准集",
+      "area": "历算",
+      "url": "https://github.com/Han-1413141/astronomy-forecast-bench",
+      "previous_id": "astro-calendar"
+    },
+    {
+      "id": "manuscript-reconstruction-bench",
+      "title": "甲骨缀合与古籍复原 AI 基准集",
       "area": "古籍",
-      "url": "https://github.com/Han-1413141/text-witness-bench"
+      "url": "https://github.com/Han-1413141/manuscript-reconstruction-bench",
+      "previous_id": "text-witness-bench"
     }
   ]
 }
