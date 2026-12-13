@@ -30,6 +30,13 @@
 
 ## 复查范围
 
+| 版本 | 数量与分组 | 原始材料索引 | 程序结果 |
+| --- | --- | --- | --- |
+| 实测 | [按来源、任务和分卷汇总](../data/shan/practice-inventory.json) | [593 条来源](../data/shan/practice-sources.json)，其中 578 条被题目直接引用 | [6 种程序 × 3 份卷](../data/shan/practice-results.json) |
+| 知识 | [按文献、题型和分卷汇总](../data/shan/knowledge-inventory.json) | [59 条来源](../data/shan/knowledge-sources.json) | [2 种程序 × 3 份卷](../data/shan/knowledge-results.json) |
+
+在来源索引里，`cited_by_items` 是直接引用该资料的题数。一题可能引用多份材料。`sha256` 对应取回的原始文件。零次引用的资料用于规则检查、版本定位或交叉比对。对照程序的统计保留了原始卷单和评分报告的校验值。运行记录与标准答案分别保管。主持人可用[导出程序](../tools/export_shan.py)重新生成这六个公开文件。
+
 来源包括[国际武术联合会](https://www.iwuf.org/)、[日本武术太极拳联盟](https://www.jwtf.or.jp/)、[韩国体育会成绩库](https://result.sports.or.kr/WU/INF201.do)、[奥克兰大学开放研究数据](https://doi.org/10.17608/k6.auckland.5960008.v1)和[国家体育总局](https://www.sport.gov.cn/)。成绩册含姓名，研究档案还涉及个人测量值。公开版按来源提供可核对的地址和摘要，未经许可的原始文件留在研究存档中。
 
 此专题已停止扩题。香港、日本旧奖表、台湾地区总统杯等候选材料，以及 62 道知识草稿，均未计入正式卷。
