@@ -1,24 +1,33 @@
-name: Verify benchmark
+name: Verify benchmark index
 on: [push, pull_request]
 permissions:
   contents: read
+
 jobs:
-  release:
-    strategy:
-      matrix:
-        include:
-          - os: ubuntu-latest
-            python: '3.11'
-          - os: windows-latest
-            python: '3.13'
-    runs-on: ${{ matrix.os }}
+  catalog:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
-      - run: python -X utf8 -m unittest discover -s tests -v
-      - run: python -X utf8 bench.py paper local/smoke --fold test
-      - run: python -X utf8 bench.py baseline --fold test
+      - name: Check repository names and links
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          index = json.loads(Path("index.json").read_text("utf-8"))
+          page = Path("README.md").read_text("utf-8")
+          repos = index["repositories"]
+          assert index["title"] in page
+          assert len(repos) == len({repo["id"] for repo in repos}) > 0
+          assert {"山", "医", "命", "相", "卜"} <= {repo["area"] for repo in repos}
+          for repo in repos:
+              link = urlsplit(repo["url"])
+              assert link.scheme == "https" and link.netloc == "github.com"
+              assert link.path == "/Han-1413141/" + repo["id"]
+              assert "AI" in repo["title"] and "基准集" in repo["title"]
+              assert "](" + repo["url"] + ")" in page, repo["id"]
+          print(f"{len(repos)} linked AI benchmarks")
+          PY

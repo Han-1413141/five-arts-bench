@@ -1,0 +1,59 @@
+{
+  "title": "五术 AI 基准集",
+  "repositories": [
+    {
+      "id": "mingli-paired-bench",
+      "title": "全种类 AI 命理基准集",
+      "area": "命",
+      "url": "https://github.com/Han-1413141/mingli-paired-bench"
+    },
+    {
+      "id": "divination-arena-bench",
+      "title": "全种类 AI 占卜基准集",
+      "area": "卜",
+      "url": "https://github.com/Han-1413141/divination-arena-bench"
+    },
+    {
+      "id": "taichi-qigong-bench",
+      "title": "太极拳与健身气功 AI 基准集",
+      "area": "山",
+      "url": "https://github.com/Han-1413141/taichi-qigong-bench"
+    },
+    {
+      "id": "tcm-case-bench",
+      "title": "中医医案 AI 基准集",
+      "area": "医",
+      "url": "https://github.com/Han-1413141/tcm-case-bench"
+    },
+    {
+      "id": "life-event-age-bench",
+      "title": "命理 AI 基准集 · 人生大事发生在几岁？",
+      "area": "命",
+      "url": "https://github.com/Han-1413141/life-event-age-bench"
+    },
+    {
+      "id": "palm-face-bench",
+      "title": "手相与面相 AI 基准集",
+      "area": "相",
+      "url": "https://github.com/Han-1413141/palm-face-bench"
+    },
+    {
+      "id": "fengshui-bench",
+      "title": "风水选址与建筑布局 AI 基准集",
+      "area": "相",
+      "url": "https://github.com/Han-1413141/fengshui-bench"
+    },
+    {
+      "id": "astro-calendar",
+      "title": "天象预报与历算 AI 基准集",
+      "area": "历算",
+      "url": "https://github.com/Han-1413141/astro-calendar"
+    },
+    {
+      "id": "text-witness-bench",
+      "title": "古籍残片拼合与文字复原 AI 基准集",
+      "area": "古籍",
+      "url": "https://github.com/Han-1413141/text-witness-bench"
+    }
+  ]
+}
